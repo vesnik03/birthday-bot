@@ -1,0 +1,4 @@
+#!/bin/bash
+
+# Запуск вашего Telegram-бота на Python
+python auto_birthday_bot.py
